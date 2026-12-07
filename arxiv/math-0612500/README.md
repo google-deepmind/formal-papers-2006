@@ -1,5 +1,7 @@
 # Classification of Element Systems over Finite Commutative Groups (`arXiv:math/0612500v3`)
 
+> This formalization is of v3 of the paper on arXiv — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then on arXiv or elsewhere, e.g. a journal publication. Any remarks here refer only to our attempt to formalize this specific version.
+
 Lean 4 formalization of *Classification of Element Systems over Finite Commutative Groups* by Junqin Li,
 Shouchuan Zhang, Hengtai Wang, and Min Wu (`arXiv:math/0612500v3`).
 

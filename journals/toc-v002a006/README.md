@@ -1,5 +1,7 @@
 # Separation of Multilinear Circuit and Formula Size (`toc-v002a006`)
 
+> This formalization is of the published version of the paper (DOI `10.4086/toc.2006.v002a006`) — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then, e.g. in a subsequent revision or extended publication. Any remarks here refer only to our attempt to formalize this specific version.
+
 Complete, `sorry`-free Lean 4 formalization of Ran Raz, *"Separation of Multilinear Circuit and Formula Size"*, Theory of Computing 2(6):121–135 (2006), DOI `10.4086/toc.2006.v002a006`, proved entirely under standard Lean axioms.
 
 ## Source & Attribution
