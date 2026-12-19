@@ -1,0 +1,105 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "arxiv-math-0606542"
+  description: "Lean 4 formalization of \"The Karoubi envelope and Lee's degeneration of Khovanov homology\" (arXiv:math/0606542v4) by Dror Bar-Natan and Kim Morrison."
+  authors:
+    - "Google DeepMind"
+  license: "Apache-2.0"
+
+sources:
+  - title: "The Karoubi envelope and Lee's degeneration of Khovanov homology"
+    authors:
+      - "Dror Bar-Natan"
+      - "Kim Morrison"
+    id: "arxiv:math/0606542"
+    type: "article"
+    relationship: "formalizes"
+    license: "CC-BY-4.0"
+    license_url: "https://creativecommons.org/licenses/by/4.0/"
+    author_endorsement: "participated"
+    year: 2006
+    url: "https://arxiv.org/abs/math/0606542v4"
+    source_category: "arxiv"
+    arxiv: "math/0606542"
+    arxiv_version: "v4"
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-papers"
+    relationship: "builds-on"
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini 4"
+
+status:
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  sorry_count: 0
+  sorry_in_definitions: 0
+  main_results:
+    - declaration: "Papers.arxiv_math_0606542.TangleDiagram.AltColoredSmoothing"
+      file: "Papers/arxiv_math_0606542/Tangle.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_0606542.LeePlanarAlgebra"
+      file: "Papers/arxiv_math_0606542/LeePlanarAlgebra.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_0606542.khovanovLeeHomotopyEquivAltColored"
+      file: "Papers/arxiv_math_0606542/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_0606542.khovanovLeeHomotopyEquivAltColoredKaroubiMat"
+      file: "Papers/arxiv_math_0606542/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_0606542.khovanovLeeBaseHomotopyEquivAltColoredKaroubiMat"
+      file: "Papers/arxiv_math_0606542/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_0606542.TangleDiagram.altColoredSmoothingEquivOrientation"
+      file: "Papers/arxiv_math_0606542/Tangle.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_0606542.TangleDiagram.card_altColoredSmoothing"
+      file: "Papers/arxiv_math_0606542/Tangle.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_0606542.exists_checkerboard_of_isPlanarWiring"
+      file: "Papers/arxiv_math_0606542/Checkerboard.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_0606542.leeHomologyIsoOrientations"
+      file: "Papers/arxiv_math_0606542/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_0606542.finsum_finrank_leeHomology_eq_two_pow"
+      file: "Papers/arxiv_math_0606542/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_0606542.standardLeeComplexIsoLeeChainComplex"
+      file: "Papers/arxiv_math_0606542/StandardLee.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_0606542.standardLeeHomologyIsoReversedComponents"
+      file: "Papers/arxiv_math_0606542/StandardLee.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_0606542.finsum_finrank_standardLeeHomology_eq_two_pow"
+      file: "Papers/arxiv_math_0606542/StandardLee.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_0606542.karoubiImage"
+      file: "Papers/arxiv_math_0606542/Karoubi.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_0606542.karoubiDecompIso"
+      file: "Papers/arxiv_math_0606542/Karoubi.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_0606542.homotopyEquivOfKaroubi"
+      file: "Papers/arxiv_math_0606542/Karoubi.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_0606542.elementary_algebra"
+      file: "Papers/arxiv_math_0606542/ElementaryAlgebra.lean"
+      sorry_count: 0
+    - declaration: "Papers.arxiv_math_0606542.OrientedTangleDiagram.homologicalHeight_eq_tangleLinkingNumber"
+      file: "Papers/arxiv_math_0606542/Tangle.lean"
+      sorry_count: 0
+
+review:
+  status: "agent-reviewed"
